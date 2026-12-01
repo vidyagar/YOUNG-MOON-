@@ -34,7 +34,7 @@ Then open `http://localhost:8000`.
 
 ## Assets and deployment
 
-Shared styling, scripts, phone configuration, SVG icon sprite, the supplied YMT moon logo in PNG variants (`logo-horizontal.png`, `logo-white.png`, `ymt-logo.png`, and `favicon.png`), and fleet imagery sit beside the HTML pages or in `assets/fleet/`. Upload all three HTML pages and all CSS, JavaScript, image, SVG, `robots.txt`, and `sitemap.xml` files to the repository or hosting document root. Relative paths support GitHub Pages project sites such as `/moon/`. No build or dependency installation is needed.
+Shared styling, scripts, phone configuration, SVG icon sprite, and fleet imagery sit beside the HTML pages or in `assets/fleet/`. The logo PNGs use the supplied Young Moon wordmark and emblem with the photographed wall background removed: `logo-horizontal.png` for the header, `logo-white.png` for the dark footer, `ymt-logo.png` for the compact mark, and `favicon.png` for the browser tab. Upload all three HTML pages and all CSS, JavaScript, image, SVG, `robots.txt`, and `sitemap.xml` files to the repository or hosting document root. Relative paths support GitHub Pages project sites such as `/moon/`. No build or dependency installation is needed.
 
 The booking form validates trip details and opens an editable, prefilled WhatsApp message. It does not submit, store, or confirm a booking.
 
